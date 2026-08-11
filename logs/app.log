@@ -1,0 +1,63 @@
+2026-08-11 11:51:01 | INFO | app | Application startup begins
+2026-08-11 11:51:02 | INFO | app | UI click logger installed
+2026-08-11 11:51:02 | INFO | app | Vazirmatn font loaded: Vazirmatn
+2026-08-11 11:51:02 | INFO | database.connection | Migration: added invoice_items.cost_price column
+2026-08-11 11:51:02 | INFO | database.connection | Schema version set to 3
+2026-08-11 11:51:02 | INFO | database.connection | Tables created successfully (schema v3)
+2026-08-11 11:51:02 | WARNING | auth | No users found - created default admin/admin account
+2026-08-11 11:51:05 | INFO | app | Login window shown
+2026-08-11 11:51:13 | INFO | auth | User logged in
+2026-08-11 11:51:13 | INFO | services.person_service | PersonService.get_all returned persons
+2026-08-11 11:51:13 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:51:13 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:51:13 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:51:14 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:51:14 | INFO | app | User authenticated, main window shown
+2026-08-11 11:51:39 | INFO | app.ui | Button clicked
+2026-08-11 11:51:56 | INFO | app.ui | Button clicked
+2026-08-11 11:52:09 | INFO | app.ui | Button clicked
+2026-08-11 11:52:11 | INFO | app.ui | Button clicked
+2026-08-11 11:52:19 | INFO | app.ui | Button clicked
+2026-08-11 11:52:31 | INFO | app.ui | Button clicked
+2026-08-11 11:52:43 | INFO | app.ui | Button clicked
+2026-08-11 11:52:47 | INFO | app.ui | Button clicked
+2026-08-11 11:52:56 | INFO | app.ui | Button clicked
+2026-08-11 11:53:04 | INFO | app.ui | Button clicked
+2026-08-11 11:53:13 | INFO | app.ui | Button clicked
+2026-08-11 11:53:24 | INFO | app.ui | Button clicked
+2026-08-11 11:53:29 | INFO | app.ui | Button clicked
+2026-08-11 11:53:31 | INFO | app.ui | Button clicked
+2026-08-11 11:53:44 | INFO | app.ui | Button clicked
+2026-08-11 11:53:45 | INFO | app.ui | Button clicked
+2026-08-11 11:53:46 | INFO | app.ui | Button clicked
+2026-08-11 11:53:48 | INFO | app.ui | Button clicked
+2026-08-11 11:53:49 | INFO | app.ui | Button clicked
+2026-08-11 11:53:49 | INFO | services.person_service | PersonService.get_all returned persons
+2026-08-11 11:53:49 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:53:52 | INFO | app.ui | Button clicked
+2026-08-11 11:53:58 | INFO | app.ui | Button clicked
+2026-08-11 11:54:01 | INFO | app.ui | Button clicked
+2026-08-11 11:54:02 | INFO | app.ui | Button clicked
+2026-08-11 11:54:45 | INFO | app.ui | Button clicked
+2026-08-11 11:54:47 | INFO | app.ui | Button clicked
+2026-08-11 11:54:47 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:54:49 | INFO | app.ui | Button clicked
+2026-08-11 11:54:49 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:54:49 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:55:21 | INFO | app.ui | Button clicked
+2026-08-11 11:55:43 | INFO | app.ui | Button clicked
+2026-08-11 11:55:43 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:55:43 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:55:43 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:55:53 | INFO | app.ui | Button clicked
+2026-08-11 11:55:58 | INFO | app.ui | Button clicked
+2026-08-11 11:56:04 | INFO | app.ui | Button clicked
+2026-08-11 11:56:14 | INFO | app.ui | Button clicked
+2026-08-11 11:56:14 | INFO | services.person_service | PersonService.get_all returned persons
+2026-08-11 11:56:14 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:56:18 | INFO | app.ui | Button clicked
+2026-08-11 11:56:19 | INFO | app.ui | Button clicked
+2026-08-11 11:56:26 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:56:26 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:56:26 | INFO | widgets.crud_page | CrudPage.load_data loaded items
+2026-08-11 11:56:32 | INFO | app.ui | Button clicked
